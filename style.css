@@ -1,0 +1,19 @@
+body.dark {
+  background-color: #121212;
+  color: white;
+}
+
+body.dark .card {
+  background-color: #1e1e1e;
+  color: white;
+}
+
+body.dark .btn-primary {
+  background-color: #058252;
+  border-color: #058252;
+}
+
+body.dark .btn-secondary {
+  background-color: #dc3545;
+  border-color: #dc3545;
+}
